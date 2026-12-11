@@ -4,7 +4,7 @@
 
 ## Skills
 
-- **Programming:** Python, C, C++
+- **Programming:** Python, C, C++, JavaScript
 - **Machine Learning & AI:** TensorFlow, Scikit-learn, NumPy, Pandas, LLMs, RAG, LangChain, Prompt Engineering, Generative AI
 - **App Development & Automation:** Flask, Streamlit, Zapier
 - **Data & BI:** SQL, MySQL, PostgreSQL, Power BI, Tableau, Excel, Spreadsheets
