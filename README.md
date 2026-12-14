@@ -2,6 +2,8 @@
 
 **SWE Apprentice at Cisco**
 
+📍 Bengaluru
+
 ## Skills
 
 - **Programming:** Python, C, C++, JavaScript
